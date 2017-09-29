@@ -8,3 +8,4 @@
 ## Session 2 (22 Sep)
 
 **Slides** [02. Distributed Database Design-1.ppt](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/02.%20Distributed%20Database%20Design-1.ppt)
+[02. Distributed Database Design-2.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/02.%20Distributed%20Database%20Design-2.pptx)
