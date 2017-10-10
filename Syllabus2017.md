@@ -12,3 +12,7 @@
 
   * Overview of Query Processing: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-1.pptx)
   * Query Decomposition and Localization: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-2.pptx)
+
+# Reading List
+## Distributed Database Design
+  * S. Kadambi, J. Chen, B.F. Cooper, D. Lomax, R. Ramakrishnan, A. Silberstein, E. Tam, H. Garcia-Molina. _Where in the World Is My Data?_ Proc. of the VLDB Endowment, 2011 [PDF(http://www.vldb.org/pvldb/vol4/p1040-kadambi.pdf)]
