@@ -15,4 +15,4 @@
 
 # Reading List
 ## Distributed Database Design
-  * S. Kadambi, J. Chen, B.F. Cooper, D. Lomax, R. Ramakrishnan, A. Silberstein, E. Tam, H. Garcia-Molina. _Where in the World Is My Data?_ Proc. of the VLDB Endowment, 2011 [PDF(http://www.vldb.org/pvldb/vol4/p1040-kadambi.pdf)]
+  * S. Kadambi, J. Chen, B.F. Cooper, D. Lomax, R. Ramakrishnan, A. Silberstein, E. Tam, H. Garcia-Molina. _Where in the World Is My Data?_ Proc. of the VLDB Endowment, 2011 [[PDF](http://www.vldb.org/pvldb/vol4/p1040-kadambi.pdf)]
