@@ -10,5 +10,5 @@
 
 ## 03. Query Processing 
 
-  * [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-1.pptx)
-  * [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-2.pptx)
+  * Overview of Query Processing: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-1.pptx)
+  * Query Decomposition and Localization: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-2.pptx)
