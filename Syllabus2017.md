@@ -16,6 +16,8 @@
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/CourseProject.pptx)
+* [Example Benchmark](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/benchmark.doc)
+
 
 
 # Reading List
