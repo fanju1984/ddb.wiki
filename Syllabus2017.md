@@ -12,6 +12,11 @@
 
   * Overview of Query Processing: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-1.pptx)
   * Query Decomposition and Localization: [03. Query Processing-2.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-2.pptx)
+* Strategies for Distributed Query Optimization: [03. Query Processing-3.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-3.pptx)
+
+## Course Project
+* [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/CourseProject.pptx)
+
 
 # Reading List
 ## Distributed Database Design
