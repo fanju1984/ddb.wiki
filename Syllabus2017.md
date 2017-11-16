@@ -26,7 +26,7 @@
 * [Example Benchmark](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/benchmark.doc)
 * Mid-term reports:
   * Group 1 (Team Leader: Chuanwen Li): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/2017/minterm-report-li.pptx)
-  * Group 2 (Team Leader: Guodong Jin): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/2017/minterm-report-jin.pdf)
+  * Group 2 (Team Leader: Guodong Jin): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/2017/midterm-report-jin.pdf)
 
 
 
