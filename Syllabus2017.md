@@ -1,24 +1,32 @@
 # Lecture Notes (Fall 2017)
 
-## 01. Introduction
+## Introduction
   * [00-Welcome.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/00-Welcome.pptx)
   * [01-Introduction.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/01.%20Introduction.pptx)
 
-## 02. Distributed Database Design
+## Distributed Database Design
   * [02. Distributed Database Design-1.ppt](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/02.%20Distributed%20Database%20Design-1.ppt)
   * [02. Distributed Database Design-2.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/02.%20Distributed%20Database%20Design-2.pptx)
 
-## 03. Query Processing 
+## Query Processing 
 
-  * Overview of Query Processing: [03. Query Processing-1.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-1.pptx)
-  * Query Decomposition and Localization: [03. Query Processing-2.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-2.pptx)
-* Strategies for Distributed Query Optimization: [03. Query Processing-3.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-3.pptx)
-* Centralized Query Optimization: [03. Query Processing-4.pptx](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Query%20Processing-4.pptx)
+  * [Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03. Overview of Query Processing.pptx)
+  * [Query Decomposition and Localization](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/04. Query Decomposition and Localization.pptx)
+
+* [Query Optimization (1/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-1.pptx)
+* [Query Optimization (2/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-2.pptx)
+* [Query Optimization (3/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-3.pptx)
+
+## 04. Transaction Management
+* [Transaction Management](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/06. Transaction Management.pptx)
 
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/CourseProject.pptx)
 * [Example Benchmark](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/benchmark.doc)
+* Mid-term reports:
+  * Group 1 (Team Leader: Chuanwen Li): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/2017/minterm-report-li.pptx)
+  * Group 2 (Team Leader: Guodong Jin): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/2017/minterm-report-jin.pdf)
 
 
 
