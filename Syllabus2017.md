@@ -11,14 +11,14 @@
 ## Query Processing 
 
   * [Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Overview%20of%20Query%20Processing.pptx)
-  * [Query Decomposition and Localization](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/04. Query Decomposition and Localization.pptx)
+  * [Query Decomposition and Localization](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/04.%20Query%20Decomposition%20and%20Localization.pptx)
 
-* [Query Optimization (1/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-1.pptx)
-* [Query Optimization (2/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-2.pptx)
-* [Query Optimization (3/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-3.pptx)
+* [Query Optimization (1/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05.%20Query%20Optimization-1.pptx)
+* [Query Optimization (2/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05.%20Query%20Optimization-2.pptx)
+* [Query Optimization (3/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05.%20Query%20Optimization-3.pptx)
 
 ## 04. Transaction Management
-* [Transaction Management](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/06. Transaction Management.pptx)
+* [Transaction Management](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/06.%20Transaction%20Management.pptx)
 
 
 # Course Project
