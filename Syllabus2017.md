@@ -10,7 +10,7 @@
 
 ## Query Processing 
 
-  * [Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03. Overview of Query Processing.pptx)
+  * [Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/03.%20Overview%20of%20Query%20Processing.pptx)
   * [Query Decomposition and Localization](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/04. Query Decomposition and Localization.pptx)
 
 * [Query Optimization (1/3)](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/05. Query Optimization-1.pptx)
