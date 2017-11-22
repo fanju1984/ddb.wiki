@@ -20,6 +20,10 @@
 ## 04. Transaction Management
 * [Transaction Management](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/06.%20Transaction%20Management.pptx)
 
+## 05. Distributed Concurrency Control
+* [Seralization Theory](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/11.%20Distributed Concurrency Control.pptx)
+
+
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/CourseProject.pptx)
