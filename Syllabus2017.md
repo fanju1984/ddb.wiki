@@ -22,8 +22,12 @@
 
 ## 05. Distributed Concurrency Control
 * [Seralization Theory](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/11.%20Distributed%20Concurrency%20Control.pptx)
+* [Pessimistic Approaches](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/11.%20Distributed%20Concurrency%20Control%20-%202%20of%203.pptx)
+* [Optimistic Approaches](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/11.%20Distributed%20Concurrency%20Control%20-%203%20of%203.pptx)
 
+## 06. Distributed DBMS Reliability
 
+*[Local Reliability Protocols](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/12.%20Distributed%20DBMS%20Reliability%20-%201%20of%203.ppt)
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Slides/CourseProject.pptx)
