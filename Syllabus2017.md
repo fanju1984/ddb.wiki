@@ -36,7 +36,11 @@
   * Group 1 (Team Leader: Chuanwen Li): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/midterm/minterm-report-li.pptx)
   * Group 2 (Team Leader: Guodong Jin): [report](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/midterm/midterm-report-jin.pdf)
 * Project Reports from Tsinghua Univ: [here](https://github.com/fanju1984/ddb/tree/master/Fall%202017/Project/Project_Ref)
-
+* Sample Data: 
+  * ASG (eno char(20), jno char(20), resp char(20) not null, dur int not null) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/asg.tsv)
+  * EMP (eno char(20) primary key, ename char(100) not null, title char(100)) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/emp.tsv)
+  * JOB (jno char(20) primary key, jname char(20) not null, budget float not null, loc char(20) not null) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/job.tsv)
+  * SAL (title char(100) primary key, sal float not null) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/sal.tsv)
 
 
 # Reading List
