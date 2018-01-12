@@ -47,7 +47,7 @@
 # Course Project Evaluation
 * [Evaluation Document](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/eval_benchmark/Benchmark_Documentation(Student).doc)
 * [Evaluation Data](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/eval_benchmark/eval_db.zip)
-
+* [Evaluation Form](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/eval_benchmark/DDB%E5%AE%9E%E9%AA%8C%E6%A3%80%E6%9F%A5%E5%8D%95.docx)
 
 # Reading List
 ## Distributed Database Design
