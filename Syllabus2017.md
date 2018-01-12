@@ -44,6 +44,10 @@
   * JOB (jno char(20) primary key, jname char(20) not null, budget float not null, loc char(20) not null) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/job.tsv)
   * SAL (title char(100) primary key, sal float not null) [sample](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/sample_data/sal.tsv)
 
+# Course Project Evaluation
+* [Evaluation Document](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/eval_benchmark/Benchmark_Documentation(Student).doc)
+* [Evaluation Data](https://github.com/fanju1984/ddb/blob/master/Fall%202017/Project/eval_benchmark/eval_db.zip)
+
 
 # Reading List
 ## Distributed Database Design
