@@ -5,4 +5,4 @@
   * [01-Introduction](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/01.%20Introduction.pptx)
 
 ## Distributed Database Design
-  * [02. Distributed Database Design](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/02-Distributed_Database_Design.pptx)
+  * [02-Distributed Database Design](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/02-Distributed_Database_Design.pptx)
