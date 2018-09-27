@@ -9,7 +9,7 @@
 
 ## Query Processing 
 
-  * [Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/03-Overview_of_Query_Processing.pptx)
+  * [03-Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/03-Overview_of_Query_Processing.pptx)
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/CourseProject.pptx)
