@@ -10,6 +10,8 @@
 ## Query Processing 
 
   * [03-Overview of Query Processing](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/03-Overview_of_Query_Processing.pptx)
+  * [04-Query Decomposition and Localization](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/04-Query_Decomposition_and_Localization.pptx)
+
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/CourseProject.pptx)
