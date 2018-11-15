@@ -26,7 +26,7 @@
 
 ## 06. Distributed DBMS Reliability
 
-* [Local Reliability Protocols](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-1.pptx)
+* [Local Reliability Protocols](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-1.ppt)
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/CourseProject.pptx)
