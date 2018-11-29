@@ -36,3 +36,4 @@
 
 # Others
 * [Andy Pavlo's Keynote](https://github.com/fanju1984/ddb/blob/master/Fall_2018/References/pavlo-keynote-sigmod2017.pdf)
+* [Paper List of Concurrency Control](https://github.com/fanju1984/ddb/blob/master/paper.txt)
