@@ -27,8 +27,12 @@
 ## 06. Distributed DBMS Reliability
 
 * [Local Reliability Protocols](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-1.ppt)
-* [Distributed Commit Protocols](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-2.pptx)
+* [Distributed Commit Protocols-1](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-2.pptx)
+* [Distributed Commit Protocols-2](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/12-Distributed_DBMS_Reliability-3.pptx)
 
 
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/CourseProject.pptx)
+
+# Others
+* [Andy Pavlo's Keynote](https://github.com/fanju1984/ddb/blob/master/Fall_2018/References/pavlo-keynote-sigmod2017.pdf)
