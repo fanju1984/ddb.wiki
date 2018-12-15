@@ -34,8 +34,8 @@
 # Course Project
 * [Project Kick-off](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Slides/CourseProject.pptx)
 # Course Project Evaluation
-* [Evaluation Document](https://github.com/fanju1984/ddb/blob/master/Fall_2018/project/Exam/ProjectDescription-Student.pdf)
-* [Evaluation Data](https://github.com/fanju1984/ddb/blob/master/Fall_2018/project/Exam/ddb2018-data.zip)
+* [Evaluation Document](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Project/Exam/ProjectDescription-Student.pdf)
+* [Evaluation Data](https://github.com/fanju1984/ddb/blob/master/Fall_2018/Project/Exam/ddb2018-data.zip)
 
 # Others
 * [Andy Pavlo's Keynote](https://github.com/fanju1984/ddb/blob/master/Fall_2018/References/pavlo-keynote-sigmod2017.pdf)
